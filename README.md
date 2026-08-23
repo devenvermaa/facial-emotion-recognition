@@ -44,6 +44,7 @@ Sad, Surprise) from live webcam video using:
 ---
 
 ## 🏗️ Model Architecture
+```
 Input (48x48x1)
 │
 ├── Conv Block 1: Conv2D(64) → BatchNorm → MaxPool → Dropout(0.25)
@@ -55,6 +56,7 @@ Input (48x48x1)
 └── Dense(7, softmax)
 
 Total Parameters: ~2.75M
+```
 
 
 ---
@@ -92,11 +94,12 @@ python webcam_demo.py
 
 ## 📁 Project Structure
 
-├── emotion_model_training.ipynb # Full training pipeline (Colab)
-├── webcam_demo.py # Real-time webcam inference
-├── best_model.h5 # Trained model weights
+```
+├── emotion_model_training.ipynb   # Full training pipeline (Colab)
+├── webcam_demo.py                 # Real-time webcam inference
+├── best_model.h5                  # Trained model weights
 └── README.md
-
+```
 
 ---
 
