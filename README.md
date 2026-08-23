@@ -1,34 +1,46 @@
-# Facial Emotion Recognition System
+# 😊 Facial Emotion Recognition System
 
-A real-time facial emotion detection system built with a Convolutional Neural Network (CNN), trained on the FER-2013 dataset.
+![Python](https://img.shields.io/badge/Python-3.8+-blue?style=flat&logo=python)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange?style=flat&logo=tensorflow)
+![OpenCV](https://img.shields.io/badge/OpenCV-4.x-green?style=flat&logo=opencv)
+![License](https://img.shields.io/badge/License-MIT-yellow?style=flat)
 
-## Overview
-This project detects 7 emotions (Angry, Disgust, Fear, Happy, Neutral, Sad, Surprise) from live webcam video using a custom CNN trained from scratch, combined with OpenCV for real-time face detection.
+A real-time facial emotion detection system built with a custom CNN trained 
+from scratch on the FER-2013 dataset, with live webcam inference using OpenCV.
 
-## Tech Stack
-- TensorFlow / Keras (CNN model)
-- OpenCV (face detection + webcam capture)
-- Python
+> 📸 **Demo:** *(Add a GIF of webcam demo here — highly recommended)*
 
-## Dataset
-FER-2013 (35,887 grayscale 48x48 images, 7 emotion classes) — sourced from Kaggle.
+---
 
-## Model Architecture
-- 3 convolutional blocks (Conv2D + BatchNorm + MaxPooling + Dropout)
-- Dense layers with dropout for classification
-- ~2.75M parameters
+## 🧠 Overview
 
-## Results
-- Validation accuracy: ~61-63%
-- Trained for 15 epochs on Google Colab (T4 GPU)
+This project detects **7 emotions** (Angry, Disgust, Fear, Happy, Neutral, 
+Sad, Surprise) from live webcam video using:
+- A **custom CNN** trained from scratch (no transfer learning)
+- **OpenCV Haar Cascades** for real-time face detection
+- End-to-end pipeline from raw dataset → trained model → live webcam demo
 
-## How to Run
-1. Clone this repo
-2. Install dependencies: `pip install tensorflow opencv-python numpy`
-3. Run: `python webcam_demo.py`
-4. Press Q to quit
+---
 
-## Files
-- `emotion_model_training.ipynb` — Colab notebook with full training pipeline
-- `webcam_demo.py` — real-time webcam emotion detection script
-- `best_model.h5` — trained model weights
+## 🛠️ Tech Stack
+
+| Component        | Technology                        |
+|-----------------|-----------------------------------|
+| Model Training  | TensorFlow / Keras                |
+| Face Detection  | OpenCV (Haar Cascade Classifier)  |
+| Inference       | Python + OpenCV webcam pipeline   |
+| Training Env    | Google Colab (T4 GPU)             |
+| Dataset         | FER-2013 (Kaggle)                 |
+
+---
+
+## 📊 Dataset
+
+**FER-2013** — 35,887 grayscale 48×48 images across 7 emotion classes.  
+- Highly imbalanced (Happy >> Disgust)  
+- Known to be one of the most challenging open emotion datasets  
+- Sourced from [Kaggle](https://www.kaggle.com/datasets/msambare/fer2013)
+
+---
+
+## 🏗️ Model Architecture
